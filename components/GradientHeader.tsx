@@ -36,12 +36,6 @@ export default function GradientHeader({
           {children && <div className="mt-10 flex justify-center">{children}</div>}
         </div>
       )}
-
-      {variant === "banner" && title && (
-        <div className="mx-auto mt-16 max-w-7xl px-6 sm:px-10">
-          <h1 className="text-4xl font-extrabold text-white sm:text-6xl">{title}</h1>
-        </div>
-      )}
     </header>
   );
 }

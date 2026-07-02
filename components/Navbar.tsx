@@ -38,14 +38,14 @@ export default function Navbar() {
       </ul>
 
       <div className="hidden items-center gap-4 md:flex">
-        <a href="tel:+10000000000" aria-label="Call" className="text-white transition hover:text-emerald-400">
+        <a href="tel:+14694109165" aria-label="Call" className="text-white transition hover:text-emerald-400">
           <Phone className="h-5 w-5" />
         </a>
         <a href="mailto:srinashg@gmail.com" aria-label="Email" className="text-white transition hover:text-emerald-400">
           <Mail className="h-5 w-5" />
         </a>
         <a
-          href="https://www.linkedin.com"
+          href="https://www.linkedin.com/in/srineshg/"
           target="_blank"
           rel="noreferrer"
           aria-label="LinkedIn"
@@ -83,14 +83,14 @@ export default function Navbar() {
             })}
           </ul>
           <div className="mt-6 flex items-center gap-4 border-t border-white/10 pt-6">
-            <a href="tel:+10000000000" aria-label="Call" className="text-white">
+            <a href="tel:+14694109165" aria-label="Call" className="text-white">
               <Phone className="h-5 w-5" />
             </a>
             <a href="mailto:srinashg@gmail.com" aria-label="Email" className="text-white">
               <Mail className="h-5 w-5" />
             </a>
             <a
-              href="https://www.linkedin.com"
+              href="https://www.linkedin.com/in/srineshg/"
               target="_blank"
               rel="noreferrer"
               aria-label="LinkedIn"

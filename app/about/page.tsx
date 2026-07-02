@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import GradientHeader from "@/components/GradientHeader";
+import Chat from "@/components/Chat";
 import { aboutMe } from "@/lib/data";
 
 export const metadata: Metadata = {
@@ -14,6 +15,7 @@ export default function AboutPage() {
         <h1 className="text-4xl font-extrabold text-zinc-900 sm:text-5xl">About Me</h1>
         <p className="mt-8 max-w-4xl leading-relaxed text-zinc-600">{aboutMe}</p>
       </section>
+      <Chat />
     </>
   );
 }
